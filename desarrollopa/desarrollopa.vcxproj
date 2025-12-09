@@ -25,7 +25,7 @@
     <ProjectGuid>{47c7af99-0bfc-46f8-a284-53d0be3b020e}</ProjectGuid>
     <RootNamespace>desarrollopa</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>Practica1_GrupoL</ProjectName>
+    <ProjectName>Practica1_GrupoL.sln</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -134,6 +134,8 @@
     <ClCompile Include="Cube.cpp" />
     <ClCompile Include="Cuboid.cpp" />
     <ClCompile Include="Cylinder.cpp" />
+    <ClCompile Include="Emmiter.cpp" />
+    <ClCompile Include="EmmiterConfiguration.cpp" />
     <ClCompile Include="Practica1_GrupoL.cpp" />
     <ClCompile Include="Display.cpp" />
     <ClCompile Include="Game.cpp" />
@@ -151,6 +153,8 @@
     <ClInclude Include="Cuboid.h" />
     <ClInclude Include="Cylinder.h" />
     <ClInclude Include="Display.h" />
+    <ClInclude Include="Emmiter.h" />
+    <ClInclude Include="EmmiterConfiguration.h" />
     <ClInclude Include="Game.h" />
     <ClInclude Include="Scene.h" />
     <ClInclude Include="Solid.h" />

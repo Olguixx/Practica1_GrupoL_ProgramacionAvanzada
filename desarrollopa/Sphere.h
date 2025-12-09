@@ -26,5 +26,6 @@ public:
 	inline void SetSlices(const int& slicesToSet) { this->slices = slicesToSet; }
 	inline void SetSlacks(const int& slacksToSet) { this->slacks = slacksToSet; }
 
+	Sphere* Clone();
 	void Render();
 };

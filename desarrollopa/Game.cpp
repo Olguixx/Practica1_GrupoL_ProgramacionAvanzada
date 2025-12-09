@@ -3,25 +3,32 @@
 
 void Game::Init()
 {
-	cout << "[GAME] Init..." << endl;
+	srand(static_cast<unsigned int>(std::time(nullptr)));
+
+	Sphere SpherePrototype = Sphere();
+	Sphere* sParticle = SpherePrototype.Clone();
+
+	EmmiterConfiguration config(1000, 10, sParticle);
+
+	emmiter.SetConfiguration(config);
+	emmiter.SetParticle(sParticle);
 }
 
 void Game::Render()
 {
-	this->teapot.Render();
-	this->display1.Render();
-	this->cube1.Render();
-	this->sphere1.Render();
+	scene.Render();
+	emmiter.Render();
 }
 
 void Game::Update()
 {
-	//cout << "[GAME] Update..." << endl;
+	emmiter.Update();
+	scene.Update();
 }
 
 void Game::ProcessKeyPressed(unsigned char key, int px, int py)
 {
-	this->display1.ProcessKeyPressed(key, px, py);
+	cout << "[GAME] Key:" << key << endl;
 }
 
 void Game::ProcessMouseClicked(int button, int state, int x, int y)

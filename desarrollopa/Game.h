@@ -1,10 +1,8 @@
 #pragma once
 #include <vector>
-#include "Solid.h"
-#include "Teapot.h"
-#include "Cube.h"
+#include "Emmiter.h"
+#include "Scene.h"
 #include "Sphere.h"
-#include "Display.h"
 
 using namespace std;
 
@@ -12,13 +10,11 @@ class Game
 {
 private:
 
-	Teapot teapot;
-	Display display1;
-	Cube cube1;
-	Sphere sphere1;
+	Emmiter emmiter;
+	Scene scene;
 
 public:
-
+	/*
 	Game() 
 	{
 		teapot.SetPosition(Vector3D(1.0, 0.0,-3.0));
@@ -30,6 +26,7 @@ public:
 		sphere1.SetPosition(Vector3D(-1.0, 1.0, -3.0));
 		sphere1.SetColor(Color(0.4f, 0.4f, 0.9f, 0.8f));
 	}
+	*/
 
 	void Init();
 	void Render();
